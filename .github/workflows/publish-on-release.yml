@@ -71,7 +71,7 @@ jobs:
           fi
 
           dotnet publish -c Release -r "$RUNTIME" -f "$TARGET_FRAMEWORK" \
-            --self-contained true \
+            --self-contained false \
             -p:PublishTrimmed="$PUBLISH_TRIMMED" \
             -p:AssemblyName="$PROJECT_NAME" \
             -p:PublishSingleFile=true \
